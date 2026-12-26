@@ -1,15 +1,30 @@
 # Changelog
 
-## 9.2.1 (TBD)
+## TBD
+
+_Compatible with: [`smart-contract`](https://github.com/ndidplatform/smart-contract) v10.1.x_
+
+BUG FIXES:
+
+- Fix latest processed block height file write not atomic and may result in a corrupted or empty file on process crash or unexpected exit.
+- Fix operations depending on latest processed block height silently not working due to corrupted latest processed block height file read by using the current block height as latest processed block height instead on process start.
+
+## 9.2.2 (November 12, 2026)
+
+_Compatible with: [`smart-contract`](https://github.com/ndidplatform/smart-contract) v10.1.x_
+
+BUG FIXES:
+
+- Change data URL parser to fix error when parsing large data URL.
+
+## 9.2.1 (November 4, 2026)
 
 _Compatible with: [`smart-contract`](https://github.com/ndidplatform/smart-contract) v10.1.x_
 
 BUG FIXES:
 
 - Fix incorrect latest supported API version report in GET `/info` response.
-- Re-subcribe to incoming messages when MQ service gRPC client subscription channel ended unexpectedly.
-- Fix latest processed block height file write not atomic and may result in a corrupted or empty file on process crash or unexpected exit.
-- Fix operations depending on latest processed block height silently not working due to corrupted latest processed block height file read by using the current block height as latest processed block height instead on process start.
+- Re-subscribe to incoming messages when MQ service gRPC client subscription channel ended unexpectedly.
 
 IMPROVEMENTS:
 
