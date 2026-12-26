@@ -1,5 +1,14 @@
 # Changelog
 
+## TBD
+
+_Compatible with: [`smart-contract`](https://github.com/ndidplatform/smart-contract) v10.1.x_
+
+OTHERS:
+
+- Update dependencies.
+- [Docker] Update all Alpine packages on final image build.
+
 ## 9.2.2 (November 12, 2026)
 
 _Compatible with: [`smart-contract`](https://github.com/ndidplatform/smart-contract) v10.1.x_
