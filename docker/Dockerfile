@@ -47,6 +47,8 @@ ENV DATA_DIRECTORY_PATH=/api/data
 # Set umask to 027
 RUN umask 027 && echo "umask 0027" >> /etc/profile
 
+RUN apk upgrade --no-cache
+
 # RUN sed -i -e 's/http:/https:/' /etc/apk/repositories
 RUN apk add --no-cache bash
 
